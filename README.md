@@ -1,3 +1,4 @@
 # Nextcloud quick installer
 TBD\
-currently in development
+currently in development\
+10% AI
